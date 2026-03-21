@@ -14,7 +14,7 @@ Analyze customer churn patterns to identify key factors affecting retention.
 ---
 
 ## 📁 Dataset
-"C:\Users\khush\OneDrive\Desktop\Custo mer Churn Project\Telco_customer_churn.xlsx"
+[Customer Churn Dataset](Dataset/customer_churn%20dataset.xlsx)
 
 ---
 
