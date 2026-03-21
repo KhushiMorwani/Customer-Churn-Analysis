@@ -34,7 +34,7 @@ Analyze customer churn patterns to identify key factors affecting retention.
 ---
 
 ## 📸 Visualizations
-![Customer Churn Distribution].(Visuals/Customer Churn Distribution.png)
+![Customer Churn Distribution].(Visuals/Customer Churn Distribution.png).
 
 ---
 
